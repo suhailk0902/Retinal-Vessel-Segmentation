@@ -5,4 +5,4 @@ I developed this project during my first semester of MSc Advanced Artificial Int
 
 I created a pipeline by using Green-channel extraction and I divided 15 images into 5 test imaages and 10 train images. I then tuned filter scales and thresholds via grid search on held-out training scans and evaluated on 10 test images, achieving 0.821 mIoU, 0.813 Dice, 0.819 sensitivity, and 0.965 AUC while conducting ablation and significance analyses.
 
-The tools that I used during this project are Python, OpenCV, NumPy, Pandas, Matplotlib, scikit-image, and SciPy. And, I executed this project on GitHub. 
+The tools that I used during this project are Python, OpenCV, NumPy, Pandas, Matplotlib, scikit-image, and SciPy. And, I executed this complete project on GitHub. 
